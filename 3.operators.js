@@ -112,7 +112,6 @@ console.log(Boolean(NaN));
 // console.log(10 - "h");
 
 // let u = null;
-
 // if ("") {
 //   console.log("run");
 // }
