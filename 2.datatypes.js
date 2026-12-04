@@ -56,5 +56,4 @@ console.log(id2);
 
 let l;
 console.log(l);
-
 console.log(m); //
