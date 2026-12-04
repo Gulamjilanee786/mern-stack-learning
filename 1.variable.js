@@ -10,7 +10,6 @@ console.log("a");
 
 //* variable declaration methods
 //? var let const
-
 // int a =20
 
 var a = 10; // {a : 10}
