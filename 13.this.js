@@ -93,7 +93,6 @@ class User {
     this.name = name;
     this.age = age;
   }
-
   getName() {
     return this.name;
   }

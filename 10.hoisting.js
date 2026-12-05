@@ -46,7 +46,8 @@ const z = 2234;
 
 console.log(x); //
 
-three(); //! ReferenceError: Cannot access 'three' before initialization
+three(); 
+//! ReferenceError: Cannot access 'three' before initialization
 let three = () => {
   console.log(x); //
   console.log("three");

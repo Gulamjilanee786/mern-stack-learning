@@ -1,4 +1,4 @@
-//! closure
+//! closure -> closure is a function that has access to its outer function scope even after the outer function has returned
 
 // function outer(a, b) {
 //   let x = 10;
@@ -14,7 +14,6 @@
 // scope {x:10}
 // parameter {a:10 , b:23}
 
-//
 //
 // callstack
 

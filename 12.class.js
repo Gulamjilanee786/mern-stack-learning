@@ -124,7 +124,6 @@ class Circle {
     this.rad = r;
   }
 }
-
 const c1 = new Circle(10);
 console.log("area", c1.area);
 c1.radius = 12;
