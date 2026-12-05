@@ -15,7 +15,6 @@
 // parameter {a:10 , b:23}
 
 //
-//
 // callstack
 
 // const outer = () => {
