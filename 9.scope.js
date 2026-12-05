@@ -1,6 +1,6 @@
-//! scope
-// visibility / accessibility of variables
+//! scope -> scope is the visibility / accessibility of variables in different parts of the code
 
+// visibility / accessibility of variables
 //* global scope
 var global_var = "Global Var";
 let global_let = "Global let";
