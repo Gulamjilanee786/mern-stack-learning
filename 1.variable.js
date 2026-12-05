@@ -1,5 +1,7 @@
 //! dynamic typed , interpreted , single threaded language
 
+//! variable -> container to store data
+
 // console.log("Hello world");
 console.log("a");
 // console.log("b");

@@ -1,4 +1,4 @@
-//* data types
+//* data types -> data types are the classification of data that tells the compiler or interpreter how the programmer intends to use the data
 
 //! primitive
 //* number
