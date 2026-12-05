@@ -123,3 +123,4 @@ const square = calculate();
 // console.log(square(2));
 // console.log(square(4));
 // console.log(square(4));
+// console.log(square(4));
