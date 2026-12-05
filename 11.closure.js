@@ -1,4 +1,4 @@
-//! closure
+//! closure -> closure is a function that has access to its outer function scope even after the outer function has returned
 
 // function outer(a, b) {
 //   let x = 10;
