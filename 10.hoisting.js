@@ -31,7 +31,6 @@ console.log(y);
 // console.log(z); //! ReferenceError: Cannot access 'z' before initialization
 
 const z = 2234;
-
 // function expression
 // {two:undefined}
 // {two:()=>{}}
