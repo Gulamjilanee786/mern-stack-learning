@@ -100,7 +100,7 @@
 
 // working directory -> staging area -> repository
 
-//* github -> github is online platform
+//* github -> GitHub is a cloud-based platform used to store, manage, share, and collaborate on Git repositories.
 
 //? git remote add origin <origin_url>
 //? git remote -v -> list remote url
