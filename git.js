@@ -100,7 +100,7 @@
 
 // working directory -> staging area -> repository
 
-//* github -> github is
+//* github -> github is online platform
 
 //? git remote add origin <origin_url>
 //? git remote -v -> list remote url
