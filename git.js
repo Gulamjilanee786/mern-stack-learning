@@ -105,3 +105,8 @@
 //? git remote add origin <origin_url>
 //? git remote -v -> list remote url
 
+//? git push origin <branch-name> -> push local branch to remote repository
+
+//? git pull origin <branch-name> -> fetch and merge changes from the remote repository to the local branch
+
+//* pull request (PR) -> a feature of GitHub that allows developers to propose changes to a repository by submitting a request for review and merging
