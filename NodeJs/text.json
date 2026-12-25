@@ -1,0 +1,11 @@
+{
+   "name": "John Doe",
+   "email": "john@gmail.com",
+   "address": {
+        "": ""
+    },
+
+   "age": 24,
+   "isActive": true,
+   "hobbies": [{}, {}, ""]
+}
